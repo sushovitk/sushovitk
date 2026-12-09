@@ -1,6 +1,6 @@
 # Sushovit Khadka
 
-> ** everything from transistors to transformers**  
+> **everything from transistors to transformers**  
 > Computer Engineering at the University of Michigan — bridging low-level hardware (digital ICs, RTL, PCB, bare-metal embedded) with AI/ML systems and backend infrastructure.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-skhadka.dev-111111?style=flat-square)](https://www.skhadka.dev)
