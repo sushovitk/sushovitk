@@ -12,7 +12,7 @@
 
 ### Recruiter Brief
 
-| Track | Focus Areas | Recent Work |
+| Track | Focus Areas | Recent Professional Experience |
 | :--- | :--- | :--- |
 | **Hardware & Embedded** | `Digital ICs` · `RTL / FPGA` · `VLSI` · `PCB` · `Bare-Metal` | Autonomous navigation & sensor fusion at **RoboworkX** |
 | **Software & AI** | `Agentic Workflows` · `MCP` · `PyTorch` · `Backend Systems` | Banking MCP server & agent quality gates at **JPMorgan Chase** |
