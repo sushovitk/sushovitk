@@ -1,7 +1,7 @@
 # Sushovit Khadka
 
 > **everything from transistors to transformers**  
-> Computer Engineering at the University of Michigan — bridging low-level hardware (digital ICs, RTL, PCB, bare-metal embedded) with AI/ML systems and backend infrastructure.
+> Computer Engineering at the University of Michigan — making low-level hardware (digital ICs, RTL, PCB, bare-metal embedded) for computationally heavy workflows. 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-skhadka.dev-111111?style=flat-square)](https://www.skhadka.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sushovit--khadka-111111?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sushovit-khadka)
@@ -71,7 +71,7 @@
 
 ## `04` Foundations
 
-* **University of Michigan** — B.S.E. in Computer Engineering *(Expected 2027)*
+* **University of Michigan** — B.S.E. in Computer Engineering and B.S. in Mathematics *(Expected 2027)*
 * **Focus:** Hardware acceleration, embedded systems, digital VLSI, autonomous perception, and production AI tooling.
 
 <!-- Optional: Uncomment below if you want a subtle monochrome GitHub stats card that matches the minimalist aesthetic.
